@@ -1,6 +1,6 @@
 {
   "name": "multilite",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Multi-writer SQLite with E2EE sync — not ready for use",
   "license": "Apache-2.0",
   "repository": {

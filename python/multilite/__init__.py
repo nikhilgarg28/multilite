@@ -3,4 +3,4 @@
 Not ready for use — reserves the PyPI name until Python bindings ship.
 """
 
-__version__ = "0.0.0"
+__version__ = "0.0.1"
