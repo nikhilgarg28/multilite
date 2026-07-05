@@ -1,9 +1,11 @@
-[workspace]
-resolver = "3"
-members = ["crate"]
-
-[workspace.package]
+[package]
+name = "multilite"
 version = "0.0.0"
 edition = "2024"
+description = "Multi-writer SQLite with E2EE sync, built on homebase — not yet ready for use"
 license = "Apache-2.0"
 repository = "https://github.com/nikhilgarg28/multilite"
+readme = "README.md"
+exclude = ["/npm", "/python"]
+
+[dependencies]

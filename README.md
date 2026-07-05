@@ -10,7 +10,7 @@ See [LAUNCH_CHECKLIST.md](https://github.com/nikhilgarg28/homebase/blob/main/LAU
 
 | Path | Registry | Publish from |
 |------|----------|--------------|
-| `crate/` | [crates.io/crates/multilite](https://crates.io/crates/multilite) | `cargo publish -p multilite` |
+| `src/` (root `Cargo.toml`) | [crates.io/crates/multilite](https://crates.io/crates/multilite) | `cargo publish` |
 | `npm/` | [npmjs.com/package/multilite](https://www.npmjs.com/package/multilite) | `cd npm && npm publish` |
 | `python/` | PyPI `multilite` | `cd python && python -m build && twine upload dist/*` |
 
@@ -18,7 +18,7 @@ See [LAUNCH_CHECKLIST.md](https://github.com/nikhilgarg28/homebase/blob/main/LAU
 
 ```bash
 # Rust
-cargo publish -p multilite
+cargo publish
 
 # npm
 cd npm && npm publish --access public
